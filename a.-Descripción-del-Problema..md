@@ -11,3 +11,5 @@ Este prototipo está compuesto por tres elementos fundamentales:
 * **DriverApp**: ​Aplicación mobile que usan los estudiantes que tienen vehículos. 
 
 * **CarpoolingServer**:​ Encargado de gestionar toda la lógica del sistema, gestiona el mapa del prototipo, las rutas y el registro de estudiantes.
+
+
