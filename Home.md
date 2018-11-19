@@ -3,7 +3,6 @@
 </p>
 
 
-
 ### Equipo:
 * **Angelo Ortiz** - *Desarrollador* - [angelortizv](https://github.com/angelortizv)
 * **Iván Solís** - *Desarrollador* - [isolis2000](https://github.com/isolis2000)
