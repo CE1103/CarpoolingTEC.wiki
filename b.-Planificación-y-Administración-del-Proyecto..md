@@ -5,7 +5,7 @@
 ```
 ```
 #### b. Historias de usuario.
-*Student App*
+**Student App**
 1. Como usuario, deseo registrarme al sistema mediante un perfil de Facebook
 	1.1 Como usuario, deseo registrar el carnet mediante un código QR
 	1.2 Como usuario, deseo poder ingresar el lugar donde vivo seleccionando un punto del mapa
