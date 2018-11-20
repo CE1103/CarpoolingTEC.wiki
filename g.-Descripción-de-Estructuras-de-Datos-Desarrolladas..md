@@ -1,8 +1,6 @@
 **Grafos:**
-
-     Los grafos conforman una estructura de vértices los cuales se conectan entre sí, en estos (en la mayor de los casos son nodos), se plantea o definen conexiones, que no siempre debe ser necesariamente mutua. De este modo se plantea un destino deseado y se crean previamente algoritmos para reconocimiento de la mejor ruta de recorrido para llegar a dicho destino.
-      Más formalmente se pueden definir como un conjunto de vértices y un conjunto de aristas. Cada arista es un par (u,v), donde u y v pertenecen al conjunto de vértices. Si este par es ordenado el grafo es dirigido.
-
 <p align="center">
 <img src="https://res.cloudinary.com/dek4evg4t/image/upload/v1541524633/carpoolingTEC/isotipo.png" width="200"/>
 </p>
+     Los grafos conforman una estructura de vértices los cuales se conectan entre sí, en estos (en la mayor de los casos son nodos), se plantea o definen conexiones, que no siempre debe ser necesariamente mutua. De este modo se plantea un destino deseado y se crean previamente algoritmos para reconocimiento de la mejor ruta de recorrido para llegar a dicho destino.
+      Más formalmente se pueden definir como un conjunto de vértices y un conjunto de aristas. Cada arista es un par (u,v), donde u y v pertenecen al conjunto de vértices. Si este par es ordenado el grafo es dirigido.
