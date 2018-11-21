@@ -7,28 +7,39 @@
 #### b. Historias de usuario.
 **Student App**
 1. Como usuario, deseo registrarme al sistema mediante un perfil de Facebook
+
 	1.1 Como usuario, deseo registrar el carnet mediante un código QR
+
 	1.2 Como usuario, deseo poder ingresar el lugar donde vivo seleccionando un punto del mapa
 2. Como usuario, deseo habilitar la opción para recibir carpooling
+
 	2.1 Como usuario, deseo solicitar servicio de carpooling
 3. Como usuario, deseo visualizar el desplazamiento del conductor en tiempo real
+
 	3.1 Como usuario, deseo visualizar el tiempo de espera para que el conductor me recoja
+
 	3.2 Como usuario, deseo visualizar el desplazamiento del vehículo durante el trayecto del viaje
 4. Como usuario, deseo calificar los choferes según el servicio que ofrecieron
+
 	4.1 Como usuario, deseo calificar a los choferes según una puntuación de 1 a 5
 5. Como usuario, deseo visualizar mi calificación promedio según las puntuaciones que me han otorgado los conductores
 
-```
 **Driver App**
 1. Como usuario, deseo registrarme al sistema mediante un perfil de LinkedIn
+
 	1.1 Como usuario, deseo registrar el carnet mediante un código QR
+
 	1.2 Como usuario, deseo poder ingresar el lugar donde vivo seleccionando un punto del mapa
 2. Como usuario, deseo habilitar la opción para ofrecer carpooling
+
 	2.1 Como usuario, deseo indicar la cantidad de espacios que llevo en el vehículo
 3. Como usuario, deseo visualizar el desplazamiento del conductor en tiempo real
+
 	3.1 Como usuario, deseo visualizar el tiempo de espera para que el conductor me recoja
+
 	3.2 Como usuario, deseo visualizar el desplazamiento del vehículo durante el trayecto del viaje
 4. Como usuario, deseo calificar los choferes según el servicio que ofrecieron
+
 	4.1 Como usuario, deseo calificar a los choferes según una puntuación de 1 a 5
 5. Como usuario, deseo visualizar mi calificación promedio según las puntuaciones que me han otorgado los conductores
 
