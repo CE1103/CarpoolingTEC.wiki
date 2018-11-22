@@ -35,6 +35,10 @@
 ### Distribución de historias de usuario por criticalidad.
 
 #### a. Alta.
+**Student App**
+1. Como usuario, deseo poder registrarme en la aplicación por medio de una cuenta de Facebook.
+2. Como usuario, deseo poder solicitar un viaje
+
 ```
 ```
 #### b. Media.
