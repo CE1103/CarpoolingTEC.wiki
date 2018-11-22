@@ -1,11 +1,11 @@
 # Lista de features e historias de usuario identificados de la especificación.
 
-### 1. Lista de features.
+## 1. Lista de features.
 
 ```
 ```
-### 2. Historias de usuario.
-**2.1. Student App**
+## 2. Historias de usuario.
+###2.1. Student App
 ```
 2.1.1. Como usuario, deseo registrarme al sistema mediante un perfil de Facebook.
 	2.1.1.1. Como usuario, deseo registrar el carnet mediante un código QR.
@@ -19,7 +19,7 @@
 	2.1.4.1. Como usuario, deseo calificar a los choferes según una puntuación de 1 a 5.
 2.1.5. Como usuario, deseo visualizar mi calificación promedio según las puntuaciones que me han otorgado los conductores.
 ```
-**2.2. Driver App**
+###2.2. Driver App
 ```
 2.2.1. Como usuario, deseo registrarme al sistema mediante un perfil de LinkedIn.
 	2.2.1.1. Como usuario, deseo registrar el carnet mediante un código QR.
@@ -33,17 +33,17 @@
 	2.2.4.1. Como usuario, deseo calificar a los choferes según una puntuación de 1 a 5.
 2.2.5. Como usuario, deseo visualizar mi calificación promedio según las puntuaciones que me han otorgado los conductores.
 ```
-### 3. Distribución de historias de usuario por criticalidad.
+## 3. Distribución de historias de usuario por criticalidad.
 
-#### 3.1. Alta.
-##3.1.1. Student App
+### 3.1. Alta.
+####3.1.1. Student App
 ```
 3.1.1.1. Como usuario, deseo poder registrarme en la aplicación por medio de una cuenta de Facebook.
 3.1.1.2. Como usuario, deseo poder solicitar un viaje
 3.1.1.3. Como usuario, deseo poder ingresar mi nombre, carnet y lugar de residencia.
 ```
 
-##3.1.2. Driver App
+####3.1.2. Driver App
 ```
 3.1.2.1. Como usuario, deseo poder registrarme en la aplicación por medio de una cuenta de LinkedIn.
 3.1.2.2. Como usuario, deseo poder habilitar la opción de carpooling.
@@ -51,21 +51,21 @@
 3.1.2.4. Como usuario, deseo poder visualizar el movimiento del vehículo a lo largo del mapa.
 ```
 
-#### 3.2. Media.
-##3.2.1. Student App
+### 3.2. Media.
+####3.2.1. Student App
 ```
 3.2.1.1. Como usuario, deseo poder calificar a los conductores con una puntuación del 1 al 5 según el servicio recibido.
 3.2.1.2. Como usuario, deseo poder visualizar mi calificación promedio según las puntuaciones otorgadas por los conductores.
 3.2.1.3. Como usuario, deseo poder visualizar el tiempo de espera hasta que el conductor me recoja.
 ```
-##3.2.2. Driver App
+####3.2.2. Driver App
 ```
 3.2.2.1. Como usuario, deseo poder calificar a los pasajeros con una puntuación del 1 al 5.
 3.2.2.2. Como usuario, deseo poder visualizar mi calificación promedio según las puntuaciones otorgadas por los pasajeros.
 3.2.2.3. Como usuario, deseo poder indicar la cantidad de espacios que llevo en mi vehículo.
 ```
 
-#### 3.3. Baja.
+### 3.3. Baja.
 ```
 ```
 
