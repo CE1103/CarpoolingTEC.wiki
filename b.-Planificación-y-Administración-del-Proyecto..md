@@ -6,6 +6,7 @@
 ```
 #### b. Historias de usuario.
 **Student App**
+```
 1. Como usuario, deseo registrarme al sistema mediante un perfil de Facebook
 	1.1 Como usuario, deseo registrar el carnet mediante un código QR
 	1.2 Como usuario, deseo poder ingresar el lugar donde vivo seleccionando un punto del mapa
@@ -17,7 +18,7 @@
 4. Como usuario, deseo calificar los choferes según el servicio que ofrecieron
 	4.1 Como usuario, deseo calificar a los choferes según una puntuación de 1 a 5
 5. Como usuario, deseo visualizar mi calificación promedio según las puntuaciones que me han otorgado los conductores
-
+```
 **Driver App**
 1. Como usuario, deseo registrarme al sistema mediante un perfil de LinkedIn
 	1.1 Como usuario, deseo registrar el carnet mediante un código QR
