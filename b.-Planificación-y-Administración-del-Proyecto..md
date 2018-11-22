@@ -53,16 +53,18 @@
 
 #### b. Media.
 **Student App**
+```
 1. Como usuario, deseo poder calificar a los conductores con una puntuación del 1 al 5 según el servicio recibido.
 2. Como usuario, deseo poder visualizar mi calificación promedio según las puntuaciones otorgadas por los conductores.
 3. Como usuario, deseo poder visualizar el tiempo de espera hasta que el conductor me recoja.
-
+```
 **Driver App**
+```
 1. Como usuario, deseo poder calificar a los pasajeros con una puntuación del 1 al 5.
 2. Como usuario, deseo poder visualizar mi calificación promedio según las puntuaciones otorgadas por los pasajeros.
 3. Como usuario, deseo poder indicar la cantidad de espacios que llevo en mi vehículo.
 ```
-```
+
 #### c. Baja.
 ```
 ```
