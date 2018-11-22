@@ -38,10 +38,26 @@
 **Student App**
 1. Como usuario, deseo poder registrarme en la aplicación por medio de una cuenta de Facebook.
 2. Como usuario, deseo poder solicitar un viaje
+3. Como usuario, deseo poder ingresar mi nombre, carnet y lugar de residencia.
 
+
+**Driver App**
+1. Como usuario, deseo poder registrarme en la aplicación por medio de una cuenta de LinkedIn.
+2. Como usuario, deseo poder habilitar la opción de carpooling.
+3. Como usuario, deseo poder ingresar mi nombre, carnet y lugar de residencia.
+4. Como usuario, deseo poder visualizar el movimiento del vehículo a lo largo del mapa.
 ```
 ```
 #### b. Media.
+**Student App**
+1. Como usuario, deseo poder calificar a los conductores con una puntuación del 1 al 5 según el servicio recibido.
+2. Como usuario, deseo poder visualizar mi calificación promedio según las puntuaciones otorgadas por los conductores.
+3. Como usuario, deseo poder visualizar el tiempo de espera hasta que el conductor me recoja.
+
+**Driver App**
+1. Como usuario, deseo poder calificar a los pasajeros con una puntuación del 1 al 5.
+2. Como usuario, deseo poder visualizar mi calificación promedio según las puntuaciones otorgadas por los pasajeros.
+3. Como usuario, deseo poder indicar la cantidad de espacios que llevo en mi vehículo.
 ```
 ```
 #### c. Baja.
