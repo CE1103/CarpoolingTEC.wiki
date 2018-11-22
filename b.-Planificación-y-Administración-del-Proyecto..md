@@ -1,4 +1,4 @@
-## Lista de features e historias de usuario identificados de la especificación.
+# Lista de features e historias de usuario identificados de la especificación.
 
 ### 1. Lista de features.
 
