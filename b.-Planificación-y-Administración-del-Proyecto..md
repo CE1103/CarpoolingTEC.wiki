@@ -1,11 +1,11 @@
 ### Lista de features e historias de usuario identificados de la especificación.
 
-#### a. Lista de features.
+#### 1. Lista de features.
 
 ```
 ```
-#### b. Historias de usuario.
-**Student App**
+#### 2. Historias de usuario.
+**2.1. Student App**
 ```
 1. Como usuario, deseo registrarme al sistema mediante un perfil de Facebook.
 	1.1 Como usuario, deseo registrar el carnet mediante un código QR.
