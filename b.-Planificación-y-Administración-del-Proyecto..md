@@ -1,10 +1,10 @@
-### Lista de features e historias de usuario identificados de la especificación.
+## Lista de features e historias de usuario identificados de la especificación.
 
-#### 1. Lista de features.
+### 1. Lista de features.
 
 ```
 ```
-#### 2. Historias de usuario.
+### 2. Historias de usuario.
 **2.1. Student App**
 ```
 1. Como usuario, deseo registrarme al sistema mediante un perfil de Facebook.
