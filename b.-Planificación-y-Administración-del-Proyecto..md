@@ -60,7 +60,13 @@
 ```
 
 ### 2.3. Baja.
+#### 2.3.1. Student App.
 ```
+2.3.1.1. Como usuario, deseo poder controlar la aplicación por medio de reconocimiento de voz.
+```
+#### 2.4.1. DriverApp.
+```
+2.4.1.1. Como usuario, deseo poder controlar la aplicación por medio de reconocimiento de voz.
 ```
 
 ## 3. Plan de iteraciones en forma de desarrollo incremental. 
