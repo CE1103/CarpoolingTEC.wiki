@@ -1,5 +1,3 @@
-# Lista de features e historias de usuario identificados de la especificación.
-
 ## 1. Lista de features e historias de usuario identificados de la especificación.
 ### 1.1. Student App.
 ```
