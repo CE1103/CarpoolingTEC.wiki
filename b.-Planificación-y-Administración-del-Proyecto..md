@@ -63,7 +63,7 @@
 ```
 ```
 
-### Plan de iteraciones en forma de desarrollo incremental. 
+## 3. Plan de iteraciones en forma de desarrollo incremental. 
 
 
 ## 4. Lista de features e historias de usuario identificados de la especificación.
@@ -99,7 +99,7 @@
 4.3.7. Dar por finalizados los viajes
 ```
 
-### Asignación de tareas a cada miembro del equipo. 
+### 5. Asignación de tareas a cada miembro del equipo. 
 Para más información acerca de Asignación de tareas a cada miembro del equipo, diríjase a: [Asignación de Tareas](https://github.com/CE1103/CarpoolingTEC/projects/1)
 
 
