@@ -105,7 +105,7 @@
 4.3.7. Dar por finalizados los viajes
 ```
 
-### 5. Asignación de tareas a cada miembro del equipo. 
+## 5. Asignación de tareas a cada miembro del equipo. 
 Para más información acerca de Asignación de tareas a cada miembro del equipo, diríjase a: [Asignación de Tareas](https://github.com/CE1103/CarpoolingTEC/projects/1)
 
 
