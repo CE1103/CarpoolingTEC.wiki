@@ -70,7 +70,9 @@
 ```
 
 ## 3. Plan de iteraciones en forma de desarrollo incremental. 
-
+<p align="center">
+<img src="https://res.cloudinary.com/dek4evg4t/image/upload/v1543169911/carpoolingTEC/649b3e5e-8fc1-4dea-9d44-ac169555f148.jpg" width="500"/>
+</p>
 
 ## 4. Lista de features e historias de usuario identificados de la especificación.
 #### 4.1. Student App.
