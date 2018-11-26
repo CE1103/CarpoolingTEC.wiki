@@ -2,7 +2,7 @@
 <img src="https://res.cloudinary.com/dbxmfax2g/image/upload/v1543254619/Diagrama_de_secuencia_b%C3%A1sico.png" width="800"/>
 </p>
 <p align="center">
-<img src="https://res.cloudinary.com/dbxmfax2g/image/upload/v1543256838/Diagrama_de_secuencia_b%C3%A1sico_4.png" width="800"/>
+<img src="https://res.cloudinary.com/dbxmfax2g/image/upload/v1543257140/Diagrama_de_secuencia_b%C3%A1sico_5.png" width="800"/>
 </p>
 <p align="center">
 <img src="" width="800"/>
