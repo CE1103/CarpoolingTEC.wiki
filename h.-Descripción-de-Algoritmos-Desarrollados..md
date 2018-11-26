@@ -1,5 +1,5 @@
-### Floyd Warshall.
-Se implementó el algoritmo **Floyd Warshall** en el servidor con el fin de encontrar la ruta más eficiente entre los nodos del grado que representan el mapa.
+### Dijkstra.
+Se implementó el algoritmo **Dijkstra** en el servidor con el fin de encontrar la ruta más eficiente entre los nodos del grado que representan el mapa.
 Este algoritmo se encuentra almacenado en el código del servidor y es llamado por medio de un método que se encuentra en el código de la aplicación de los clientes y los conductores.
 
 
